@@ -1,0 +1,15 @@
+:root { --brand:#7a1f3d; --ink:#1d2a44; --line:#e3e0d6; }
+body, body.bg-light { background: #f3f1ea !important; color: var(--ink); font-family: 'Segoe UI', system-ui, sans-serif; }
+.topbar { background: var(--brand); color: #fff; position: sticky; top: 0; z-index: 10; }
+.topbar .inner { max-width: 1100px; margin: auto; padding: .75rem 1rem; display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; }
+.brand { font-size: 1.75rem; font-weight: 700; }
+.brand small { display: block; font-size: .8rem; font-weight: 400; }
+.tabs button { background: none; border: 0; color: #fff; padding: .45rem 1rem; border-radius: 6px; font-weight: 600; }
+.tabs button.active { background: #fff; color: var(--brand); }
+main { max-width: 1100px; margin: auto; padding: 1.5rem 1rem; }
+.card { border: 1px solid var(--line); border-radius: 10px; }
+.card-header { background: #fff; font-weight: 700; font-size: 1.15rem; padding: .8rem 1rem; }
+.btn-primary { background: var(--brand); border-color: var(--brand); }
+.btn-primary:hover, .btn-primary:active { background: #5c162d !important; border-color: #5c162d !important; }
+.table { vertical-align: middle; }
+td .btn { margin-bottom: 2px; }
